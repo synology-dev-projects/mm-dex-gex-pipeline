@@ -1,0 +1,18 @@
+{
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ],
+    "python.analysis.extraPaths": [
+        "/workspaces/Quant System/common-lib"
+    ],
+    "agent.terminal.allowedCommands": [
+        "ssh *",
+        "Get-Content*",
+        "Test-Path*",
+        "python*"
+    ]
+}
